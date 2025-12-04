@@ -1,0 +1,4 @@
+[submodule "netty"]
+	path = netty
+	url = https://github.com/netty/netty
+	branch = netty-4.2.7.Final
