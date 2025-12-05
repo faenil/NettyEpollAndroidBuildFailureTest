@@ -17,6 +17,14 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        externalNativeBuild {
+            cmake {
+                // Netty source dirs, on separate lines just for readability
+                arguments += "-DNETTY_REPO_DIR=${projectDir.parent}/netty"
+                arguments += "-DNETTY-JNI-UTIL_REPO_DIR=${projectDir.parent}/netty-jni-util"
+            }
+        }
     }
 
     buildTypes {
