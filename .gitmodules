@@ -1,7 +1,7 @@
 [submodule "netty"]
 	path = netty
-	url = https://github.com/netty/netty
-	branch = netty-4.2.7.Final
+	url = https://github.com/faenil/netty.git
+	branch = android-epoll-fixes-4.2.7.Final
 [submodule "netty-jni-util"]
 	path = netty-jni-util
 	url = https://github.com/netty/netty-jni-util/
